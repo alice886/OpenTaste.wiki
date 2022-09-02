@@ -1,5 +1,6 @@
 
-![Screen Shot 2022-08-31 at 9 56 13 AM](https://user-images.githubusercontent.com/93701088/187736024-ad1d0a39-cdcc-42c0-8ade-a328ef5f462e.png)
+![Screen Shot 2022-09-01 at 9 33 39 PM](https://user-images.githubusercontent.com/93701088/188059661-56b4a98a-28c5-4b0c-9034-52d830dc517b.png)
+
 
 
 
@@ -39,6 +40,7 @@
 |close_time|Time|not null|
 |cuisine|String|not null|
 |capacity|Integer|not null|
+|cover|String|not null|
 
 * ForeignKey - `owner_id= db.Column(db.Integer, db.ForeignKey('users.id'),nullable=False)`  
 * Many-to-One: many restaurants can be owned by 1 user -  
