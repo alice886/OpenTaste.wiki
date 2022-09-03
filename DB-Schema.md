@@ -1,5 +1,5 @@
 
-![Screen Shot 2022-09-02 at 9 26 05 PM](https://user-images.githubusercontent.com/93701088/188255770-470a5198-3deb-4ce5-9ea3-713c1c70692e.png)
+![Screen Shot 2022-09-03 at 12 51 16 AM](https://user-images.githubusercontent.com/93701088/188261539-24f9b52d-6a1d-424e-8eff-c7cc045a030e.png)
 
 
 
@@ -67,7 +67,6 @@
 |occasion|String||
 |special_request|String||
 |created_at|Time|not null|
-|confirmation_number|Integer|not null|
 
 * `restaurant_id` is nullable -> when a restaurant is deleted, should still show the voided reservation for users 
 * ForeignKey - `user_id= db.Column(db.Integer, db.ForeignKey('users.id'),nullable=False)`  
