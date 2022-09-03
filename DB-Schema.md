@@ -1,6 +1,5 @@
 
-![Screen Shot 2022-09-01 at 9 33 39 PM](https://user-images.githubusercontent.com/93701088/188059661-56b4a98a-28c5-4b0c-9034-52d830dc517b.png)
-
+![Screen Shot 2022-09-02 at 9 26 05 PM](https://user-images.githubusercontent.com/93701088/188255770-470a5198-3deb-4ce5-9ea3-713c1c70692e.png)
 
 
 
@@ -40,6 +39,7 @@
 |close_time|Time|not null|
 |cuisine|String|not null|
 |capacity|Integer|not null|
+|availability|Integer||
 |cover|String|not null|
 
 * ForeignKey - `owner_id= db.Column(db.Integer, db.ForeignKey('users.id'),nullable=False)`  
