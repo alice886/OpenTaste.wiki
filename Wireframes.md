@@ -19,10 +19,6 @@ or a modal on Home page:
 ![Screen Shot 2022-08-29 at 4 15 47 PM](https://user-images.githubusercontent.com/93701088/187314919-f82149ad-2f1b-44d7-9053-369aea9c8bbb.png)
 
 
-## Review Page:
-![image](https://user-images.githubusercontent.com/93701088/187314600-5c853965-8b24-4c4e-8350-691c65a175aa.png)
-![image](https://user-images.githubusercontent.com/93701088/187314630-e52d7970-774d-4fa5-84c2-8568b691c18d.png)
-
 ## Saved Restaurants
 ![Screen Shot 2022-08-29 at 4 15 22 PM](https://user-images.githubusercontent.com/93701088/187314886-29654f53-b806-44d3-bd75-eaaa967e6e2d.png)
 
